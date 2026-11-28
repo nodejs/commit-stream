@@ -1,3 +1,9 @@
+## [3.0.5](https://github.com/nodejs/commit-stream/compare/v3.0.4...v3.0.5) (2026-11-28)
+
+### Bug Fixes
+
+* match green-button (#N) only on the summary line ([#42](https://github.com/nodejs/commit-stream/issues/42)) ([d011e37](https://github.com/nodejs/commit-stream/commit/d011e37d730f6ed770b42ee6ecf26efe0b24f3a1)), closes [#N](https://github.com/nodejs/commit-stream/issues/N) [#N](https://github.com/nodejs/commit-stream/issues/N) [#12](https://github.com/nodejs/commit-stream/issues/12) [#7](https://github.com/nodejs/commit-stream/issues/7)
+
 ## [3.0.4](https://github.com/nodejs/commit-stream/compare/v3.0.3...v3.0.4) (2026-11-20)
 
 ### Bug Fixes
