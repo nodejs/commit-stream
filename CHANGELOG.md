@@ -1,3 +1,9 @@
+## [3.0.6](https://github.com/nodejs/commit-stream/compare/v3.0.5...v3.0.6) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump @types/node from 24.19.4 to 26.6.11 ([#43](https://github.com/nodejs/commit-stream/issues/43)) ([3acb4f9](https://github.com/nodejs/commit-stream/commit/3acb4f96a8b49b4c809a34346521e6b2f738d2dd))
+
 ## [3.0.5](https://github.com/nodejs/commit-stream/compare/v3.0.4...v3.0.5) (2026-11-28)
 
 ### Bug Fixes
