@@ -1,3 +1,9 @@
+## [3.0.7](https://github.com/nodejs/commit-stream/compare/v3.0.6...v3.0.7) (2026-12-04)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#44](https://github.com/nodejs/commit-stream/issues/44)) ([a8d102a](https://github.com/nodejs/commit-stream/commit/a8d102adc1c816f811390a641b0757059106c75e))
+
 ## [3.0.6](https://github.com/nodejs/commit-stream/compare/v3.0.5...v3.0.6) (2026-12-01)
 
 ### Trivial Changes
